@@ -1,0 +1,19 @@
+
+name = "apt-hosted-toolbox-worker"
+main = "src/index.js"
+compatibility_date = "2025-10-11"
+account_id = "257b7e468437a1105470c725617d9268"
+workers_dev = true
+
+
+[env.production]
+name = "apt-hosted-toolbox-worker"
+workers_dev = true
+# No custom routes yet — deploys to workers.dev. Add routes later once a Cloudflare zone is configured.
+
+
+[env.sandbox]
+# Sandbox environment — useful for a Cloudflare-deployed sandbox/staging worker.
+# You can set secrets for this env with `wrangler secret put <NAME> --env sandbox`.
+name = "apt-hosted-toolbox-worker"
+workers_dev = false

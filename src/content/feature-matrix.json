@@ -1,0 +1,162 @@
+[
+  {
+    "feature": "Primary use case",
+    "sim": "Legacy hosted payment form, simple PCI-minimized integration (not recommended for new projects)",
+    "dpm": "Merchant-hosted form, posts directly to Authorize.net",
+    "simpleCheckout": "Buy Now/Donate buttons for quick sales",
+    "invoicing": "Send invoices and accept payments online",
+    "unifiedCheckout": "Modern, unified hosted checkout (Visa Acceptance) for all payment types"
+  },
+  {
+    "feature": "Who hosts payment fields?",
+    "sim": "Authorize.net",
+    "dpm": "Merchant site",
+    "simpleCheckout": "Authorize.net",
+    "invoicing": "Authorize.net",
+    "unifiedCheckout": "Visa Acceptance (hosted overlay)"
+  },
+  {
+    "feature": "Who hosts checkout flow?",
+    "sim": "Authorize.net",
+    "dpm": "Merchant (posts to Authorize.net)",
+    "simpleCheckout": "Authorize.net",
+    "invoicing": "Authorize.net",
+    "unifiedCheckout": "Visa Acceptance (hosted modal)"
+  },
+  {
+    "feature": "Who creates the transaction?",
+    "sim": "Authorize.net",
+    "dpm": "Authorize.net (after post)",
+    "simpleCheckout": "Authorize.net",
+    "invoicing": "Authorize.net",
+    "unifiedCheckout": "Visa Acceptance platform"
+  },
+  {
+    "feature": "Tokenization method",
+    "sim": "N/A (form post)",
+    "dpm": "N/A (form post)",
+    "simpleCheckout": "N/A (form post)",
+    "invoicing": "N/A (form post)",
+    "unifiedCheckout": "Hosted tokenization (Visa Acceptance)"
+  },
+  {
+    "feature": "Requires server-side API call?",
+    "sim": "No",
+    "dpm": "No (optional for receipt)",
+    "simpleCheckout": "No",
+    "invoicing": "No (optional for status)",
+    "unifiedCheckout": "Yes (for order fulfillment)"
+  },
+  {
+    "feature": "PCI posture (typical)",
+    "sim": "SAQ A",
+    "dpm": "SAQ A-EP",
+    "simpleCheckout": "SAQ A",
+    "invoicing": "SAQ A",
+    "unifiedCheckout": "SAQ A (lowest)"
+  },
+  {
+    "feature": "Merchant controls checkout UI?",
+    "sim": "Minimal (hosted form)",
+    "dpm": "Full (merchant site)",
+    "simpleCheckout": "Minimal (button)",
+    "invoicing": "None",
+    "unifiedCheckout": "Minimal (hosted overlay)"
+  },
+  {
+    "feature": "Branding visible to customer",
+    "sim": "Minimal",
+    "dpm": "Full (merchant)",
+    "simpleCheckout": "Minimal",
+    "invoicing": "Minimal",
+    "unifiedCheckout": "Minimal (Visa Acceptance)"
+  },
+  {
+    "feature": "Mobile-friendly",
+    "sim": "Yes",
+    "dpm": "Depends on merchant site",
+    "simpleCheckout": "Yes",
+    "invoicing": "Yes",
+    "unifiedCheckout": "Yes (responsive)"
+  },
+  {
+    "feature": "Supports cards",
+    "sim": "Yes",
+    "dpm": "Yes",
+    "simpleCheckout": "Yes",
+    "invoicing": "Yes",
+    "unifiedCheckout": "Yes"
+  },
+  {
+    "feature": "Supports eCheck / ACH",
+    "sim": "Yes",
+    "dpm": "Yes",
+    "simpleCheckout": "No",
+    "invoicing": "No",
+    "unifiedCheckout": "No (cards, wallets, PayPal)"
+  },
+  {
+    "feature": "Supports saved payment methods",
+    "sim": "No",
+    "dpm": "No",
+    "simpleCheckout": "No",
+    "invoicing": "No",
+    "unifiedCheckout": "Yes (vaulted cards, wallets)"
+  },
+  {
+    "feature": "Best for subscriptions/recurring",
+    "sim": "No",
+    "dpm": "Possible (custom logic)",
+    "simpleCheckout": "No",
+    "invoicing": "No",
+    "unifiedCheckout": "Possible (via Visa Acceptance API)"
+  },
+  {
+    "feature": "Legacy integration replaced",
+    "sim": "SIM (legacy, deprecated)",
+    "dpm": "DPM",
+    "simpleCheckout": "Simple Checkout",
+    "invoicing": "Invoicing",
+    "unifiedCheckout": "Accept Hosted, AcceptJS, AcceptUI"
+  },
+  {
+    "feature": "Frontend complexity",
+    "sim": "Low",
+    "dpm": "High",
+    "simpleCheckout": "Low",
+    "invoicing": "Low",
+    "unifiedCheckout": "Low"
+  },
+  {
+    "feature": "Backend complexity",
+    "sim": "Low",
+    "dpm": "High",
+    "simpleCheckout": "Low",
+    "invoicing": "Low",
+    "unifiedCheckout": "Medium"
+  },
+  {
+    "feature": "Risk of PCI mis-implementation",
+    "sim": "Low",
+    "dpm": "High",
+    "simpleCheckout": "Low",
+    "invoicing": "Low",
+    "unifiedCheckout": "Lowest (fully hosted)"
+  },
+  {
+    "feature": "Webhooks support",
+    "sim": "No",
+    "dpm": "No",
+    "simpleCheckout": "No",
+    "invoicing": "No",
+    "unifiedCheckout": "Yes (Visa Acceptance events)"
+  },
+  {
+    "feature": "Recommended for new projects?",
+    "sim": "No (legacy, deprecated)",
+    "dpm": "No (legacy)",
+    "simpleCheckout": "No (limited)",
+    "invoicing": "Yes, for invoicing needs",
+    "unifiedCheckout": "Yes, for all new migrations"
+  }
+]
